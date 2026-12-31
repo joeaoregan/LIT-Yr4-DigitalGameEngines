@@ -57,6 +57,12 @@ Zombie Apocalypse is a 3D First Person Shooter (FPS), created in Unity as part o
 
 ---
 
+## Controls
+
+![Keyboard Controls](docs/images/svg/keyboard_controls.svg)
+
+---
+
 ## Screenshots
 
 ![alt text](https://raw.githubusercontent.com/joeaoregan/Yr4_Digital_Game_Engines_CA/master/Screenshots/ZombieApocaplypseTitle.png "Title Screens")

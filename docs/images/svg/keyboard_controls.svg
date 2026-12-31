@@ -1,0 +1,813 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 435" width="100%" height="100%" role="img" aria-label="Zombie Apocalypse - Keyboard Controls">
+  <!-- METADATA: JTdCJTIyYXBwJTIyJTNBJTIyQ29udHJvbGxlckxheW91dFN0dWRpbyUyMiUyQyUyMnZlcnNpb24lMjIlM0ElMjIxLjAlMjIlMkMlMjJ0aXRsZSUyMiUzQSUyMlpvbWJpZSUyMEFwb2NhbHlwc2UlMjAtJTIwS2V5Ym9hcmQlMjBDb250cm9scyUyMiUyQyUyMmF1dGhvciUyMiUzQSUyMkpvZSUyME8nUmVnYW4lMjIlMkMlMjJsb2dvVGV4dCUyMiUzQSUyMlpvbWJpZSUyMEFwb2NhbHlwc2UlMjAtJTIwS2V5Ym9hcmQlMjBDb250cm9scyUyMiUyQyUyMmxvZ29VcmwlMjIlM0ElMjJodHRwcyUzQSUyRiUyRmdpdGh1Yi5jb20lMkZqb2Vhb3JlZ2FuJTJGTElULVlyNC1EaWdpdGFsR2FtZUVuZ2luZXMlMjIlMkMlMjJvc01vZGUlMjIlM0ElMjJ3aW5kb3dzJTIyJTJDJTIyYWNjZW50RW5hYmxlZCUyMiUzQWZhbHNlJTJDJTIyYWNjZW50Q29sb3IlMjIlM0ElMjIlMjMwMDc4ZDQlMjIlMkMlMjJhY2NlbnRXQVNEJTIyJTNBdHJ1ZSUyQyUyMmdyb3VwcyUyMiUzQSU1QiU3QiUyMmlkJTIyJTNBJTIybW92ZW1lbnQlMjIlMkMlMjJuYW1lJTIyJTNBJTIyTW92ZW1lbnQlMjAlMjYlMjBNb2JpbGl0eSUyMiUyQyUyMmNvbG9yJTIyJTNBJTIyJTIzMDZiNmQ0JTIyJTJDJTIyYmclMjIlM0ElMjJyZ2JhKDYlMkMlMjAxODIlMkMlMjAyMTIlMkMlMjAwLjI1KSUyMiU3RCUyQyU3QiUyMmlkJTIyJTNBJTIyY29tYmF0JTIyJTJDJTIybmFtZSUyMiUzQSUyMkNvbWJhdCUyMCUyNiUyMFdlYXBvbnMlMjIlMkMlMjJjb2xvciUyMiUzQSUyMiUyM2VmNDQ0NCUyMiUyQyUyMmJnJTIyJTNBJTIycmdiYSgyMzklMkMlMjA2OCUyQyUyMDY4JTJDJTIwMC4yNSklMjIlN0QlMkMlN0IlMjJpZCUyMiUzQSUyMmludGVyYWN0JTIyJTJDJTIybmFtZSUyMiUzQSUyMldvcmxkJTIwSW50ZXJhY3Rpb24lMjIlMkMlMjJjb2xvciUyMiUzQSUyMiUyM2Y1OWUwYiUyMiUyQyUyMmJnJTIyJTNBJTIycmdiYSgyNDUlMkMlMjAxNTglMkMlMjAxMSUyQyUyMDAuMjUpJTIyJTdEJTJDJTdCJTIyaWQlMjIlM0ElMjJhdWRpbyUyMiUyQyUyMm5hbWUlMjIlM0ElMjJNdXNpYyUyMCUyNiUyMEF1ZGlvJTIyJTJDJTIyY29sb3IlMjIlM0ElMjIlMjM4YjVjZjYlMjIlMkMlMjJiZyUyMiUzQSUyMnJnYmEoMTM5JTJDJTIwOTIlMkMlMjAyNDYlMkMlMjAwLjI1KSUyMiU3RCUyQyU3QiUyMmlkJTIyJTNBJTIyc3lzdGVtJTIyJTJDJTIybmFtZSUyMiUzQSUyMlN5c3RlbSUyMCUyRiUyMFBhdXNlJTIyJTJDJTIyY29sb3IlMjIlM0ElMjIlMjMxMGI5ODElMjIlMkMlMjJiZyUyMiUzQSUyMnJnYmEoMTYlMkMlMjAxODUlMkMlMjAxMjklMkMlMjAwLjI1KSUyMiU3RCU1RCUyQyUyMnN0ZXBzJTIyJTNBJTVCJTdCJTIyaWQlMjIlM0ElMjJzdGVwLTAlMjIlMkMlMjJncm91cElkJTIyJTNBJTIybW92ZW1lbnQlMjIlMkMlMjJrZXlzJTIyJTNBJTVCJTIyS2V5VyUyMiUyQyUyMktleUElMjIlMkMlMjJLZXlTJTIyJTJDJTIyS2V5RCUyMiU1RCUyQyUyMnRhZyUyMiUzQSUyMkZJUlNULVBFUlNPTiUyME1PVkVNRU5UJTIwJUUyJTgwJUEyJTIwUFJJTUFSWSUyMiUyQyUyMnRpdGxlJTIyJTNBJTIyVyUyMCUyRiUyMEElMjAlMkYlMjBTJTIwJTJGJTIwRCUyMCVFMiU4NiU5MiUyME1vdmUlMjBGb3J3YXJkJTJDJTIwTGVmdCUyQyUyMEJhY2slMkMlMjBSaWdodCUyMiUyQyUyMmRlc2MlMjIlM0ElMjJTdGFuZGFyZCUyMEZQUyUyMG1vdmVtZW50JTIwYXJvdW5kJTIwdGhlJTIwY29tcG91bmQlMkMlMjBwYXNzYWdld2F5cyUyQyUyMGFuZCUyMHVuZGVyZ3JvdW5kJTIwbGFiJTIyJTdEJTJDJTdCJTIyaWQlMjIlM0ElMjJzdGVwLTElMjIlMkMlMjJncm91cElkJTIyJTNBJTIybW92ZW1lbnQlMjIlMkMlMjJrZXlzJTIyJTNBJTVCJTIyQXJyb3dVcCUyMiUyQyUyMkFycm93TGVmdCUyMiUyQyUyMkFycm93RG93biUyMiUyQyUyMkFycm93UmlnaHQlMjIlNUQlMkMlMjJ0YWclMjIlM0ElMjJGSVJTVC1QRVJTT04lMjBNT1ZFTUVOVCUyMCVFMiU4MCVBMiUyMEFMVEVSTkFUSVZFJTIyJTJDJTIydGl0bGUlMjIlM0ElMjJBcnJvdyUyMEtleXMlMjAoJTIwJUUyJTg2JTkxJTIwJTJGJTIwJUUyJTg2JTkwJTIwJTJGJTIwJUUyJTg2JTkzJTIwJTJGJTIwJUUyJTg2JTkyJTIwKSUyMCVFMiU4NiU5MiUyME1vdmUlMjAlMjYlMjBOYXZpZ2F0ZSUyME1lbnVzJTIyJTJDJTIyZGVzYyUyMiUzQSUyMkFsdGVybmF0aXZlJTIwZGlyZWN0aW9uYWwlMjBtb3ZlbWVudCUyMGFuZCUyMG1lbnUlMjBzZWxlY3Rpb24lMjBhY3Jvc3MlMjBzY2VuZXMlMjIlN0QlMkMlN0IlMjJpZCUyMiUzQSUyMnN0ZXAtMiUyMiUyQyUyMmdyb3VwSWQlMjIlM0ElMjJtb3ZlbWVudCUyMiUyQyUyMmtleXMlMjIlM0ElNUIlMjJTaGlmdExlZnQlMjIlNUQlMkMlMjJ0YWclMjIlM0ElMjJNT0JJTElUWSUyMCVFMiU4MCVBMiUyMFNQUklOVCUyMiUyQyUyMnRpdGxlJTIyJTNBJTIyTGVmdCUyMFNoaWZ0JTIwKEhvbGQpJTIwJUUyJTg2JTkyJTIwUnVuJTIyJTJDJTIyZGVzYyUyMiUzQSUyMkhvbGQlMjB3aGlsZSUyMG1vdmluZyUyMHRvJTIwc3ByaW50JTIwYXdheSUyMGZyb20lMjBhcHByb2FjaGluZyUyMHpvbWJpZXMlMjIlN0QlMkMlN0IlMjJpZCUyMiUzQSUyMnN0ZXAtMyUyMiUyQyUyMmdyb3VwSWQlMjIlM0ElMjJtb3ZlbWVudCUyMiUyQyUyMmtleXMlMjIlM0ElNUIlMjJTcGFjZSUyMiU1RCUyQyUyMnRhZyUyMiUzQSUyMk1PQklMSVRZJTIwJUUyJTgwJUEyJTIwSlVNUCUyMiUyQyUyMnRpdGxlJTIyJTNBJTIyU3BhY2ViYXIlMjAlRTIlODYlOTIlMjBKdW1wJTIyJTJDJTIyZGVzYyUyMiUzQSUyMkxlYXAlMjBvdmVyJTIwbG93JTIwb2JzdGFjbGVzJTIwYW5kJTIwZGVicmlzJTIwKGFsc28lMjBib3VuZCUyMHRvJTIwbWlkZGxlJTIwbW91c2UlMjBidXR0b24pJTIyJTdEJTJDJTdCJTIyaWQlMjIlM0ElMjJzdGVwLTQlMjIlMkMlMjJncm91cElkJTIyJTNBJTIyY29tYmF0JTIyJTJDJTIya2V5cyUyMiUzQSU1QiUyMkNvbnRyb2xMZWZ0JTIyJTVEJTJDJTIydGFnJTIyJTNBJTIyQ09NQkFUJTIwJUUyJTgwJUEyJTIwRklSRSUyMCUyRiUyMEFUVEFDSyUyMiUyQyUyMnRpdGxlJTIyJTNBJTIyTGVmdCUyMEN0cmwlMjAlRTIlODYlOTIlMjBTaG9vdCUyMCUyRiUyME1lbGVlJTIwQXR0YWNrJTIyJTJDJTIyZGVzYyUyMiUzQSUyMkZpcmVzJTIwTTklMjBwaXN0b2wlMjBvciUyMHN3aW5ncyUyMGNoYWluc2F3JTIwJTJGJTIwY3Jvd2JhciUyMChhbHNvJTIwbGVmdCUyMG1vdXNlJTIwYnV0dG9uKSUyMiU3RCUyQyU3QiUyMmlkJTIyJTNBJTIyc3RlcC01JTIyJTJDJTIyZ3JvdXBJZCUyMiUzQSUyMmNvbWJhdCUyMiUyQyUyMmtleXMlMjIlM0ElNUIlMjJLZXlSJTIyJTVEJTJDJTIydGFnJTIyJTNBJTIyQ09NQkFUJTIwJUUyJTgwJUEyJTIwUkVMT0FEJTIyJTJDJTIydGl0bGUlMjIlM0ElMjJSJTIwS2V5JTIwJUUyJTg2JTkyJTIwUmVsb2FkJTIwV2VhcG9uJTIyJTJDJTIyZGVzYyUyMiUzQSUyMlJlbG9hZHMlMjB0aGUlMjBNOSUyMHBpc3RvbCUyMG1hZ2F6aW5lJTIwZnJvbSUyMHJlc2VydmUlMjBhbW11bml0aW9uJTIyJTdEJTJDJTdCJTIyaWQlMjIlM0ElMjJzdGVwLTYlMjIlMkMlMjJncm91cElkJTIyJTNBJTIyY29tYmF0JTIyJTJDJTIya2V5cyUyMiUzQSU1QiUyMk51bXBhZFN1YnRyYWN0JTIyJTJDJTIyTnVtcGFkQWRkJTIyJTVEJTJDJTIydGFnJTIyJTNBJTIyQ09NQkFUJTIwJUUyJTgwJUEyJTIwV0VBUE9OJTIwU0VMRUNUJTIyJTJDJTIydGl0bGUlMjIlM0ElMjJOdW1wYWQlMjAlNUIlMjAtJTIwJTVEJTIwJTJGJTIwJTVCJTIwJTJCJTIwJTVEJTIwJUUyJTg2JTkyJTIwU3dpdGNoJTIwV2VhcG9uJTIyJTJDJTIyZGVzYyUyMiUzQSUyMkN5Y2xlcyUyMGJldHdlZW4lMjB1bmxvY2tlZCUyMHdlYXBvbnMlM0ElMjBNOSUyMHBpc3RvbCUyQyUyMGNoYWluc2F3JTJDJTIwYW5kJTIwY3Jvd2JhciUyMiU3RCUyQyU3QiUyMmlkJTIyJTNBJTIyc3RlcC03JTIyJTJDJTIyZ3JvdXBJZCUyMiUzQSUyMmludGVyYWN0JTIyJTJDJTIya2V5cyUyMiUzQSU1QiUyMktleUUlMjIlNUQlMkMlMjJ0YWclMjIlM0ElMjJXT1JMRCUyMElOVEVSQUNUSU9OJTIwJUUyJTgwJUEyJTIwQUNUSU9OJTIyJTJDJTIydGl0bGUlMjIlM0ElMjJFJTIwS2V5JTIwJUUyJTg2JTkyJTIwSW50ZXJhY3QlMkMlMjBQaWNrJTIwVXAlMkMlMjBvciUyME9wZW4lMjBEb29ycyUyMiUyQyUyMmRlc2MlMjIlM0ElMjJQaWNrcyUyMHVwJTIwd2VhcG9ucyUyQyUyMHRyaWdnZXJzJTIwc3dpdGNoZXMlMkMlMjBhbmQlMjBvcGVucyUyMHNlY3VyaXR5JTIwZG9vcnMlMjAocmVjb21tZW5kZWQlMjBpbiUyMFdlYkdMKSUyMiU3RCUyQyU3QiUyMmlkJTIyJTNBJTIyc3RlcC04JTIyJTJDJTIyZ3JvdXBJZCUyMiUzQSUyMmF1ZGlvJTIyJTJDJTIya2V5cyUyMiUzQSU1QiUyMkNvbW1hJTIyJTJDJTIyUGVyaW9kJTIyJTVEJTJDJTIydGFnJTIyJTNBJTIyQVVESU8lMjBDT05UUk9MUyUyMCVFMiU4MCVBMiUyMFNPVU5EVFJBQ0slMjIlMkMlMjJ0aXRsZSUyMiUzQSUyMkNvbW1hJTIwKCUyMCUyQyUyMCklMjAlMkYlMjBQZXJpb2QlMjAoJTIwLiUyMCklMjAlRTIlODYlOTIlMjBQcmV2aW91cyUyMCUyRiUyME5leHQlMjBNdXNpYyUyMFRyYWNrJTIyJTJDJTIyZGVzYyUyMiUzQSUyMlNraXBzJTIwYmV0d2VlbiUyMG9yaWdpbmFsJTIwc291bmR0cmFjayUyMHRyYWNrcyUyMChvciUyMHNob290JTIwdGhlJTIwSGktRmklMjAlMkYlMjB3YWxsJTIwc3BlYWtlcnMpJTIyJTdEJTJDJTdCJTIyaWQlMjIlM0ElMjJzdGVwLTklMjIlMkMlMjJncm91cElkJTIyJTNBJTIyc3lzdGVtJTIyJTJDJTIya2V5cyUyMiUzQSU1QiUyMkVzY2FwZSUyMiU1RCUyQyUyMnRhZyUyMiUzQSUyMlNZU1RFTSUyME5BVklHQVRJT04lMjAlRTIlODAlQTIlMjBQQVVTRSUyMiUyQyUyMnRpdGxlJTIyJTNBJTIyRXNjJTIwJUUyJTg2JTkyJTIwUGF1c2UlMjBHYW1lJTIyJTJDJTIyZGVzYyUyMiUzQSUyMk9wZW5zJTIwdGhlJTIwUGF1c2UlMjBtZW51JTIwdG8lMjByZXN1bWUlMjBnYW1lcGxheSUyMG9yJTIwcmV0dXJuJTIwdG8lMjB0aGUlMjBNYWluJTIwTWVudSUyMiU3RCU1RCU3RA== -->
+  <defs>
+    <style>
+      :root {
+        --kb-case: #1e293b;
+        --kb-case-stroke: #334155;
+        --kb-key-fill: #0f172a;
+        --kb-key-stroke: #475569;
+        --kb-text: #f8fafc;
+        --kb-sub: #94a3b8;
+        --kb-dish: rgba(255, 255, 255, 0.03);
+        --banner-bg: rgba(15, 23, 42, 0.75);
+        --banner-stroke: #334155;
+        --grp-movement: #06b6d4;
+        --grp-movement-bg: rgba(6, 182, 212, 0.25);
+        --grp-combat: #ef4444;
+        --grp-combat-bg: rgba(239, 68, 68, 0.25);
+        --grp-interact: #f59e0b;
+        --grp-interact-bg: rgba(245, 158, 11, 0.25);
+        --grp-audio: #8b5cf6;
+        --grp-audio-bg: rgba(139, 92, 246, 0.25);
+        --grp-system: #10b981;
+        --grp-system-bg: rgba(16, 185, 129, 0.25);
+      }
+
+      @media (prefers-color-scheme: light) {
+        :root {
+          --kb-case: #e2e8f0;
+          --kb-case-stroke: #cbd5e1;
+          --kb-key-fill: #ffffff;
+          --kb-key-stroke: #94a3b8;
+          --kb-text: #1e293b;
+          --kb-sub: #64748b;
+          --kb-dish: rgba(0, 0, 0, 0.03);
+          --banner-bg: rgba(15, 23, 42, 0.04);
+          --banner-stroke: #cbd5e1;
+        }
+      }
+
+      .kb-case {
+        fill: var(--kb-case);
+        stroke: var(--kb-case-stroke);
+        stroke-width: 3;
+        rx: 24px;
+      }
+
+      .key-base {
+        fill: var(--kb-key-fill);
+        stroke: var(--kb-key-stroke);
+        stroke-width: 1.5;
+        rx: 6px;
+      }
+
+      .key-lbl {
+        font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        font-weight: 600;
+        font-size: 11px;
+        fill: var(--kb-text);
+        text-anchor: middle;
+        dominant-baseline: central;
+        pointer-events: none;
+      }
+
+      .key-lbl-sub {
+        font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        font-weight: 500;
+        font-size: 8px;
+        fill: var(--kb-sub);
+        text-anchor: middle;
+        dominant-baseline: central;
+        pointer-events: none;
+      }
+
+      .banner-box {
+        fill: var(--banner-bg);
+        stroke: var(--banner-stroke);
+        stroke-width: 1.5;
+        rx: 12px;
+      }
+
+      .banner-tag {
+        font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+        font-weight: 800;
+        font-size: 9.5px;
+        letter-spacing: 0.14em;
+        text-anchor: middle;
+      }
+
+      .banner-text {
+        font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        font-weight: 700;
+        font-size: 14px;
+        fill: var(--kb-text);
+        text-anchor: middle;
+      }
+
+      .banner-sub {
+        font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        font-weight: 500;
+        font-size: 10px;
+        fill: var(--kb-sub);
+        text-anchor: middle;
+      }
+
+      .cap-step {
+        opacity: 0;
+      }
+
+      @keyframes anim_step_0 {
+        0%, 0.00% { fill: var(--kb-key-fill); stroke: #06b6d4; stroke-width: 1.8; filter: none; }
+        0.10%, 9.90% {
+          fill: rgba(6, 182, 212, 0.25);
+          stroke: #06b6d4;
+          stroke-width: 2.2;
+          filter: drop-shadow(0 0 8px #06b6d4);
+        }
+        10.00%, 100% { fill: var(--kb-key-fill); stroke: #06b6d4; stroke-width: 1.8; filter: none; }
+      }
+      @keyframes anim_step_1 {
+        0%, 10.00% { fill: var(--kb-key-fill); stroke: #06b6d4; stroke-width: 1.8; filter: none; }
+        10.10%, 19.90% {
+          fill: rgba(6, 182, 212, 0.25);
+          stroke: #06b6d4;
+          stroke-width: 2.2;
+          filter: drop-shadow(0 0 8px #06b6d4);
+        }
+        20.00%, 100% { fill: var(--kb-key-fill); stroke: #06b6d4; stroke-width: 1.8; filter: none; }
+      }
+      @keyframes anim_step_2 {
+        0%, 20.00% { fill: var(--kb-key-fill); stroke: #06b6d4; stroke-width: 1.8; filter: none; }
+        20.10%, 29.90% {
+          fill: rgba(6, 182, 212, 0.25);
+          stroke: #06b6d4;
+          stroke-width: 2.2;
+          filter: drop-shadow(0 0 8px #06b6d4);
+        }
+        30.00%, 100% { fill: var(--kb-key-fill); stroke: #06b6d4; stroke-width: 1.8; filter: none; }
+      }
+      @keyframes anim_step_3 {
+        0%, 30.00% { fill: var(--kb-key-fill); stroke: #06b6d4; stroke-width: 1.8; filter: none; }
+        30.10%, 39.90% {
+          fill: rgba(6, 182, 212, 0.25);
+          stroke: #06b6d4;
+          stroke-width: 2.2;
+          filter: drop-shadow(0 0 8px #06b6d4);
+        }
+        40.00%, 100% { fill: var(--kb-key-fill); stroke: #06b6d4; stroke-width: 1.8; filter: none; }
+      }
+      @keyframes anim_step_4 {
+        0%, 40.00% { fill: var(--kb-key-fill); stroke: #ef4444; stroke-width: 1.8; filter: none; }
+        40.10%, 49.90% {
+          fill: rgba(239, 68, 68, 0.25);
+          stroke: #ef4444;
+          stroke-width: 2.2;
+          filter: drop-shadow(0 0 8px #ef4444);
+        }
+        50.00%, 100% { fill: var(--kb-key-fill); stroke: #ef4444; stroke-width: 1.8; filter: none; }
+      }
+      @keyframes anim_step_5 {
+        0%, 50.00% { fill: var(--kb-key-fill); stroke: #ef4444; stroke-width: 1.8; filter: none; }
+        50.10%, 59.90% {
+          fill: rgba(239, 68, 68, 0.25);
+          stroke: #ef4444;
+          stroke-width: 2.2;
+          filter: drop-shadow(0 0 8px #ef4444);
+        }
+        60.00%, 100% { fill: var(--kb-key-fill); stroke: #ef4444; stroke-width: 1.8; filter: none; }
+      }
+      @keyframes anim_step_6 {
+        0%, 60.00% { fill: var(--kb-key-fill); stroke: #ef4444; stroke-width: 1.8; filter: none; }
+        60.10%, 69.90% {
+          fill: rgba(239, 68, 68, 0.25);
+          stroke: #ef4444;
+          stroke-width: 2.2;
+          filter: drop-shadow(0 0 8px #ef4444);
+        }
+        70.00%, 100% { fill: var(--kb-key-fill); stroke: #ef4444; stroke-width: 1.8; filter: none; }
+      }
+      @keyframes anim_step_7 {
+        0%, 70.00% { fill: var(--kb-key-fill); stroke: #f59e0b; stroke-width: 1.8; filter: none; }
+        70.10%, 79.90% {
+          fill: rgba(245, 158, 11, 0.25);
+          stroke: #f59e0b;
+          stroke-width: 2.2;
+          filter: drop-shadow(0 0 8px #f59e0b);
+        }
+        80.00%, 100% { fill: var(--kb-key-fill); stroke: #f59e0b; stroke-width: 1.8; filter: none; }
+      }
+      @keyframes anim_step_8 {
+        0%, 80.00% { fill: var(--kb-key-fill); stroke: #8b5cf6; stroke-width: 1.8; filter: none; }
+        80.10%, 89.90% {
+          fill: rgba(139, 92, 246, 0.25);
+          stroke: #8b5cf6;
+          stroke-width: 2.2;
+          filter: drop-shadow(0 0 8px #8b5cf6);
+        }
+        90.00%, 100% { fill: var(--kb-key-fill); stroke: #8b5cf6; stroke-width: 1.8; filter: none; }
+      }
+      @keyframes anim_step_9 {
+        0%, 90.00% { fill: var(--kb-key-fill); stroke: #10b981; stroke-width: 1.8; filter: none; }
+        90.10%, 99.90% {
+          fill: rgba(16, 185, 129, 0.25);
+          stroke: #10b981;
+          stroke-width: 2.2;
+          filter: drop-shadow(0 0 8px #10b981);
+        }
+        100.00%, 100% { fill: var(--kb-key-fill); stroke: #10b981; stroke-width: 1.8; filter: none; }
+      }
+
+      @keyframes capCycle_0 {
+        0%, 0.00% { opacity: 0; pointer-events: none; }
+        0.10%, 9.90% { opacity: 1; pointer-events: auto; }
+        10.00%, 100% { opacity: 0; pointer-events: none; }
+      }
+      .cap-step-0 { animation: capCycle_0 20s infinite; }
+      @keyframes capCycle_1 {
+        0%, 10.00% { opacity: 0; pointer-events: none; }
+        10.10%, 19.90% { opacity: 1; pointer-events: auto; }
+        20.00%, 100% { opacity: 0; pointer-events: none; }
+      }
+      .cap-step-1 { animation: capCycle_1 20s infinite; }
+      @keyframes capCycle_2 {
+        0%, 20.00% { opacity: 0; pointer-events: none; }
+        20.10%, 29.90% { opacity: 1; pointer-events: auto; }
+        30.00%, 100% { opacity: 0; pointer-events: none; }
+      }
+      .cap-step-2 { animation: capCycle_2 20s infinite; }
+      @keyframes capCycle_3 {
+        0%, 30.00% { opacity: 0; pointer-events: none; }
+        30.10%, 39.90% { opacity: 1; pointer-events: auto; }
+        40.00%, 100% { opacity: 0; pointer-events: none; }
+      }
+      .cap-step-3 { animation: capCycle_3 20s infinite; }
+      @keyframes capCycle_4 {
+        0%, 40.00% { opacity: 0; pointer-events: none; }
+        40.10%, 49.90% { opacity: 1; pointer-events: auto; }
+        50.00%, 100% { opacity: 0; pointer-events: none; }
+      }
+      .cap-step-4 { animation: capCycle_4 20s infinite; }
+      @keyframes capCycle_5 {
+        0%, 50.00% { opacity: 0; pointer-events: none; }
+        50.10%, 59.90% { opacity: 1; pointer-events: auto; }
+        60.00%, 100% { opacity: 0; pointer-events: none; }
+      }
+      .cap-step-5 { animation: capCycle_5 20s infinite; }
+      @keyframes capCycle_6 {
+        0%, 60.00% { opacity: 0; pointer-events: none; }
+        60.10%, 69.90% { opacity: 1; pointer-events: auto; }
+        70.00%, 100% { opacity: 0; pointer-events: none; }
+      }
+      .cap-step-6 { animation: capCycle_6 20s infinite; }
+      @keyframes capCycle_7 {
+        0%, 70.00% { opacity: 0; pointer-events: none; }
+        70.10%, 79.90% { opacity: 1; pointer-events: auto; }
+        80.00%, 100% { opacity: 0; pointer-events: none; }
+      }
+      .cap-step-7 { animation: capCycle_7 20s infinite; }
+      @keyframes capCycle_8 {
+        0%, 80.00% { opacity: 0; pointer-events: none; }
+        80.10%, 89.90% { opacity: 1; pointer-events: auto; }
+        90.00%, 100% { opacity: 0; pointer-events: none; }
+      }
+      .cap-step-8 { animation: capCycle_8 20s infinite; }
+      @keyframes capCycle_9 {
+        0%, 90.00% { opacity: 0; pointer-events: none; }
+        90.10%, 99.90% { opacity: 1; pointer-events: auto; }
+        100.00%, 100% { opacity: 0; pointer-events: none; }
+      }
+      .cap-step-9 { animation: capCycle_9 20s infinite; }
+    </style>
+  </defs>
+
+  <!-- Keyboard Chassis -->
+  <rect x="0" y="0" width="960" height="318" class="kb-case" />
+
+  <!-- Top Header Logo -->
+  <a href="https://github.com/joeaoregan/LIT-Yr4-DigitalGameEngines" target="_blank" rel="noopener noreferrer">
+    <rect x="15" y="0" width="930" height="20" class="banner-box" />
+    <text x="480" y="14" style="font-family: system-ui; font-weight: 800; font-size: 10px; fill: var(--kb-sub); text-anchor: middle; letter-spacing: 0.15em;">ZOMBIE APOCALYPSE - KEYBOARD CONTROLS</text>
+  </a>
+
+  <text x="905" y="312" style="font-family: system-ui; font-weight: 500; font-size: 6px; fill: var(--kb-sub); text-anchor: middle; letter-spacing: 0.15em;">© 2026 Joe O&#x27;Regan</text>
+
+  <!-- Keys Group -->
+  <g id="keys-matrix">
+    <g id="Escape" transform="translate(16, 25)">
+      <rect x="0" y="0" width="36" height="24" class="key-base key-assigned" stroke="#10b981" stroke-width="1.8" style="animation: anim_step_9 20s infinite;" rx="6" />
+      <text x="18" y="13" class="key-lbl">esc</text>
+    </g>
+    <g id="F1" transform="translate(66, 25)">
+      <rect x="0" y="0" width="36" height="24" class="key-base" rx="6" />
+      <text x="18" y="13" class="key-lbl">F1</text>
+    </g>
+    <g id="F2" transform="translate(66, 25)">
+      <rect x="42" y="0" width="36" height="24" class="key-base" rx="6" />
+      <text x="60" y="13" class="key-lbl">F2</text>
+    </g>
+    <g id="F3" transform="translate(66, 25)">
+      <rect x="84" y="0" width="36" height="24" class="key-base" rx="6" />
+      <text x="102" y="13" class="key-lbl">F3</text>
+    </g>
+    <g id="F4" transform="translate(66, 25)">
+      <rect x="126" y="0" width="36" height="24" class="key-base" rx="6" />
+      <text x="144" y="13" class="key-lbl">F4</text>
+    </g>
+    <g id="F5" transform="translate(248, 25)">
+      <rect x="0" y="0" width="36" height="24" class="key-base" rx="6" />
+      <text x="18" y="13" class="key-lbl">F5</text>
+    </g>
+    <g id="F6" transform="translate(248, 25)">
+      <rect x="42" y="0" width="36" height="24" class="key-base" rx="6" />
+      <text x="60" y="13" class="key-lbl">F6</text>
+    </g>
+    <g id="F7" transform="translate(248, 25)">
+      <rect x="84" y="0" width="36" height="24" class="key-base" rx="6" />
+      <text x="102" y="13" class="key-lbl">F7</text>
+    </g>
+    <g id="F8" transform="translate(248, 25)">
+      <rect x="126" y="0" width="36" height="24" class="key-base" rx="6" />
+      <text x="144" y="13" class="key-lbl">F8</text>
+    </g>
+    <g id="F9" transform="translate(430, 25)">
+      <rect x="0" y="0" width="36" height="24" class="key-base" rx="6" />
+      <text x="18" y="13" class="key-lbl">F9</text>
+    </g>
+    <g id="F10" transform="translate(430, 25)">
+      <rect x="42" y="0" width="36" height="24" class="key-base" rx="6" />
+      <text x="60" y="13" class="key-lbl">F10</text>
+    </g>
+    <g id="F11" transform="translate(430, 25)">
+      <rect x="84" y="0" width="36" height="24" class="key-base" rx="6" />
+      <text x="102" y="13" class="key-lbl">F11</text>
+    </g>
+    <g id="F12" transform="translate(430, 25)">
+      <rect x="126" y="0" width="36" height="24" class="key-base" rx="6" />
+      <text x="144" y="13" class="key-lbl">F12</text>
+    </g>
+    <g id="Device1" transform="translate(638, 25)">
+      <rect x="0" y="0" width="36" height="24" class="key-base" rx="6" />
+      <g transform="translate(7.5, 7.5)">
+        <text x="0" y="8" class="key-lbl-sub" style="font-size: 9px; font-weight: 700; text-anchor: start;">1</text>
+        <g transform="translate(8, 0)">
+          <rect x="0" y="0" width="13" height="8.5" rx="1" fill="#334155" />
+          <rect x="1" y="1" width="11" height="6.5" rx="0.5" fill="var(--kb-sub)" />
+          <path d="M-1.5,9 L14.5,9 L13,11 L-0.2,11 Z" fill="#64748b" />
+        </g>
+      </g>
+    </g>
+    <g id="Device2" transform="translate(638, 25)">
+      <rect x="42" y="0" width="36" height="24" class="key-base" rx="6" />
+      <g transform="translate(49.5, 7.5)">
+        <text x="0" y="8" class="key-lbl-sub" style="font-size: 9px; font-weight: 700; text-anchor: start;">2</text>
+        <g transform="translate(8, 0)">
+          <rect x="0" y="0" width="13" height="8.5" rx="1" fill="#334155" />
+          <rect x="1" y="1" width="11" height="6.5" rx="0.5" fill="var(--kb-sub)" />
+          <path d="M-1.5,9 L14.5,9 L13,11 L-0.2,11 Z" fill="#64748b" />
+        </g>
+      </g>
+    </g>
+    <g id="Device3" transform="translate(638, 25)">
+      <rect x="84" y="0" width="36" height="24" class="key-base" rx="6" />
+      <g transform="translate(91.5, 7.5)">
+        <text x="0" y="8" class="key-lbl-sub" style="font-size: 9px; font-weight: 700; text-anchor: start;">3</text>
+        <g transform="translate(8, 0)">
+          <rect x="0" y="0" width="13" height="8.5" rx="1" fill="#334155" />
+          <rect x="1" y="1" width="11" height="6.5" rx="0.5" fill="var(--kb-sub)" />
+          <path d="M-1.5,9 L14.5,9 L13,11 L-0.2,11 Z" fill="#64748b" />
+        </g>
+      </g>
+    </g>
+    <g id="LaunchApp2" transform="translate(774, 25)">
+      <rect x="0" y="0" width="38" height="24" class="key-base" rx="6" />
+      <text x="19" y="13" class="key-lbl-sub">calc</text>
+    </g>
+    <g id="PrintScreen" transform="translate(774, 25)">
+      <rect x="44" y="0" width="38" height="24" class="key-base" rx="6" />
+      <text x="63" y="13" class="key-lbl-sub">snip</text>
+    </g>
+    <g id="BrowserSearch" transform="translate(774, 25)">
+      <rect x="88" y="0" width="38" height="24" class="key-base" rx="6" />
+      <text x="107" y="13" class="key-lbl-sub">search</text>
+    </g>
+    <g id="LockScreen" transform="translate(774, 25)">
+      <rect x="132" y="0" width="38" height="24" class="key-base" rx="6" />
+      <text x="151" y="13" class="key-lbl-sub">lock</text>
+    </g>
+    <g id="Backquote" transform="translate(16, 60)">
+      <rect x="0" y="0" width="36" height="42" class="key-base" rx="6" />
+      <text x="18" y="22" class="key-lbl">`</text>
+    </g>
+    <g id="Digit1" transform="translate(16, 60)">
+      <rect x="42" y="0" width="36" height="42" class="key-base" rx="6" />
+      <text x="60" y="22" class="key-lbl">1</text>
+    </g>
+    <g id="Digit2" transform="translate(16, 60)">
+      <rect x="84" y="0" width="36" height="42" class="key-base" rx="6" />
+      <text x="102" y="22" class="key-lbl">2</text>
+    </g>
+    <g id="Digit3" transform="translate(16, 60)">
+      <rect x="126" y="0" width="36" height="42" class="key-base" rx="6" />
+      <text x="144" y="22" class="key-lbl">3</text>
+    </g>
+    <g id="Digit4" transform="translate(16, 60)">
+      <rect x="168" y="0" width="36" height="42" class="key-base" rx="6" />
+      <text x="186" y="22" class="key-lbl">4</text>
+    </g>
+    <g id="Digit5" transform="translate(16, 60)">
+      <rect x="210" y="0" width="36" height="42" class="key-base" rx="6" />
+      <text x="228" y="22" class="key-lbl">5</text>
+    </g>
+    <g id="Digit6" transform="translate(16, 60)">
+      <rect x="252" y="0" width="36" height="42" class="key-base" rx="6" />
+      <text x="270" y="22" class="key-lbl">6</text>
+    </g>
+    <g id="Digit7" transform="translate(16, 60)">
+      <rect x="294" y="0" width="36" height="42" class="key-base" rx="6" />
+      <text x="312" y="22" class="key-lbl">7</text>
+    </g>
+    <g id="Digit8" transform="translate(16, 60)">
+      <rect x="336" y="0" width="36" height="42" class="key-base" rx="6" />
+      <text x="354" y="22" class="key-lbl">8</text>
+    </g>
+    <g id="Digit9" transform="translate(16, 60)">
+      <rect x="378" y="0" width="36" height="42" class="key-base" rx="6" />
+      <text x="396" y="22" class="key-lbl">9</text>
+    </g>
+    <g id="Digit0" transform="translate(16, 60)">
+      <rect x="420" y="0" width="36" height="42" class="key-base" rx="6" />
+      <text x="438" y="22" class="key-lbl">0</text>
+    </g>
+    <g id="Minus" transform="translate(16, 60)">
+      <rect x="462" y="0" width="36" height="42" class="key-base" rx="6" />
+      <text x="480" y="22" class="key-lbl">-</text>
+    </g>
+    <g id="Equal" transform="translate(16, 60)">
+      <rect x="504" y="0" width="36" height="42" class="key-base" rx="6" />
+      <text x="522" y="22" class="key-lbl">=</text>
+    </g>
+    <g id="Backspace" transform="translate(16, 60)">
+      <rect x="546" y="0" width="60" height="42" class="key-base" rx="6" />
+      <text x="576" y="22" class="key-lbl">backspace</text>
+    </g>
+    <g id="Insert" transform="translate(638, 60)">
+      <rect x="0" y="0" width="36" height="42" class="key-base" rx="6" />
+      <text x="18" y="22" class="key-lbl-sub">ins</text>
+    </g>
+    <g id="Home" transform="translate(638, 60)">
+      <rect x="42" y="0" width="36" height="42" class="key-base" rx="6" />
+      <text x="60" y="22" class="key-lbl-sub">home</text>
+    </g>
+    <g id="PageUp" transform="translate(638, 60)">
+      <rect x="84" y="0" width="36" height="42" class="key-base" rx="6" />
+      <text x="102" y="22" class="key-lbl-sub">pg up</text>
+    </g>
+    <g id="NumLock" transform="translate(774, 60)">
+      <rect x="0" y="0" width="38" height="42" class="key-base" rx="6" />
+      <text x="19" y="22" class="key-lbl">clear</text>
+    </g>
+    <g id="NumpadDivide" transform="translate(774, 60)">
+      <rect x="44" y="0" width="38" height="42" class="key-base" rx="6" />
+      <text x="63" y="22" class="key-lbl">/</text>
+    </g>
+    <g id="NumpadMultiply" transform="translate(774, 60)">
+      <rect x="88" y="0" width="38" height="42" class="key-base" rx="6" />
+      <text x="107" y="22" class="key-lbl">*</text>
+    </g>
+    <g id="NumpadSubtract" transform="translate(774, 60)">
+      <rect x="132" y="0" width="38" height="42" class="key-base key-assigned" stroke="#ef4444" stroke-width="1.8" style="animation: anim_step_6 20s infinite;" rx="6" />
+      <text x="151" y="22" class="key-lbl">-</text>
+    </g>
+    <g id="Tab" transform="translate(16, 110)">
+      <rect x="0" y="0" width="54" height="42" class="key-base" rx="6" />
+      <text x="27" y="22" class="key-lbl">tab</text>
+    </g>
+    <g id="KeyQ" transform="translate(16, 110)">
+      <rect x="60" y="0" width="36" height="42" class="key-base" rx="6" />
+      <text x="78" y="22" class="key-lbl">Q</text>
+    </g>
+    <g id="KeyW" transform="translate(16, 110)">
+      <rect x="102" y="0" width="36" height="42" class="key-base key-assigned" stroke="#06b6d4" stroke-width="1.8" style="animation: anim_step_0 20s infinite;" rx="6" />
+      <text x="120" y="22" class="key-lbl">W</text>
+    </g>
+    <g id="KeyE" transform="translate(16, 110)">
+      <rect x="144" y="0" width="36" height="42" class="key-base key-assigned" stroke="#f59e0b" stroke-width="1.8" style="animation: anim_step_7 20s infinite;" rx="6" />
+      <text x="162" y="22" class="key-lbl">E</text>
+    </g>
+    <g id="KeyR" transform="translate(16, 110)">
+      <rect x="186" y="0" width="36" height="42" class="key-base key-assigned" stroke="#ef4444" stroke-width="1.8" style="animation: anim_step_5 20s infinite;" rx="6" />
+      <text x="204" y="22" class="key-lbl">R</text>
+    </g>
+    <g id="KeyT" transform="translate(16, 110)">
+      <rect x="228" y="0" width="36" height="42" class="key-base" rx="6" />
+      <text x="246" y="22" class="key-lbl">T</text>
+    </g>
+    <g id="KeyY" transform="translate(16, 110)">
+      <rect x="270" y="0" width="36" height="42" class="key-base" rx="6" />
+      <text x="288" y="22" class="key-lbl">Y</text>
+    </g>
+    <g id="KeyU" transform="translate(16, 110)">
+      <rect x="312" y="0" width="36" height="42" class="key-base" rx="6" />
+      <text x="330" y="22" class="key-lbl">U</text>
+    </g>
+    <g id="KeyI" transform="translate(16, 110)">
+      <rect x="354" y="0" width="36" height="42" class="key-base" rx="6" />
+      <text x="372" y="22" class="key-lbl">I</text>
+    </g>
+    <g id="KeyO" transform="translate(16, 110)">
+      <rect x="396" y="0" width="36" height="42" class="key-base" rx="6" />
+      <text x="414" y="22" class="key-lbl">O</text>
+    </g>
+    <g id="KeyP" transform="translate(16, 110)">
+      <rect x="438" y="0" width="36" height="42" class="key-base" rx="6" />
+      <text x="456" y="22" class="key-lbl">P</text>
+    </g>
+    <g id="BracketLeft" transform="translate(16, 110)">
+      <rect x="480" y="0" width="36" height="42" class="key-base" rx="6" />
+      <text x="498" y="22" class="key-lbl">[</text>
+    </g>
+    <g id="BracketRight" transform="translate(16, 110)">
+      <rect x="522" y="0" width="36" height="42" class="key-base" rx="6" />
+      <text x="540" y="22" class="key-lbl">]</text>
+    </g>
+    <g id="Backslash" transform="translate(16, 110)">
+      <rect x="564" y="0" width="42" height="42" class="key-base" rx="6" />
+      <text x="585" y="22" class="key-lbl">\</text>
+    </g>
+    <g id="Delete" transform="translate(638, 110)">
+      <rect x="0" y="0" width="36" height="42" class="key-base" rx="6" />
+      <text x="18" y="22" class="key-lbl-sub">del</text>
+    </g>
+    <g id="End" transform="translate(638, 110)">
+      <rect x="42" y="0" width="36" height="42" class="key-base" rx="6" />
+      <text x="60" y="22" class="key-lbl-sub">end</text>
+    </g>
+    <g id="PageDown" transform="translate(638, 110)">
+      <rect x="84" y="0" width="36" height="42" class="key-base" rx="6" />
+      <text x="102" y="22" class="key-lbl-sub">pg dn</text>
+    </g>
+    <g id="Numpad7" transform="translate(774, 110)">
+      <rect x="0" y="0" width="38" height="42" class="key-base" rx="6" />
+      <text x="19" y="22" class="key-lbl">7</text>
+    </g>
+    <g id="Numpad8" transform="translate(774, 110)">
+      <rect x="44" y="0" width="38" height="42" class="key-base" rx="6" />
+      <text x="63" y="22" class="key-lbl">8</text>
+    </g>
+    <g id="Numpad9" transform="translate(774, 110)">
+      <rect x="88" y="0" width="38" height="42" class="key-base" rx="6" />
+      <text x="107" y="22" class="key-lbl">9</text>
+    </g>
+    <g id="NumpadAdd" transform="translate(774, 110)">
+      <rect x="132" y="0" width="38" height="92" class="key-base key-assigned" stroke="#ef4444" stroke-width="1.8" style="animation: anim_step_6 20s infinite;" rx="6" />
+      <text x="151" y="46" class="key-lbl">+</text>
+    </g>
+    <g id="CapsLock" transform="translate(16, 160)">
+      <rect x="0" y="0" width="66" height="42" class="key-base" rx="6" />
+      <text x="33" y="22" class="key-lbl">caps</text>
+    </g>
+    <g id="KeyA" transform="translate(16, 160)">
+      <rect x="72" y="0" width="36" height="42" class="key-base key-assigned" stroke="#06b6d4" stroke-width="1.8" style="animation: anim_step_0 20s infinite;" rx="6" />
+      <text x="90" y="22" class="key-lbl">A</text>
+    </g>
+    <g id="KeyS" transform="translate(16, 160)">
+      <rect x="114" y="0" width="36" height="42" class="key-base key-assigned" stroke="#06b6d4" stroke-width="1.8" style="animation: anim_step_0 20s infinite;" rx="6" />
+      <text x="132" y="22" class="key-lbl">S</text>
+    </g>
+    <g id="KeyD" transform="translate(16, 160)">
+      <rect x="156" y="0" width="36" height="42" class="key-base key-assigned" stroke="#06b6d4" stroke-width="1.8" style="animation: anim_step_0 20s infinite;" rx="6" />
+      <text x="174" y="22" class="key-lbl">D</text>
+    </g>
+    <g id="KeyF" transform="translate(16, 160)">
+      <rect x="198" y="0" width="36" height="42" class="key-base" rx="6" />
+      <text x="216" y="22" class="key-lbl">F</text>
+    </g>
+    <g id="KeyG" transform="translate(16, 160)">
+      <rect x="240" y="0" width="36" height="42" class="key-base" rx="6" />
+      <text x="258" y="22" class="key-lbl">G</text>
+    </g>
+    <g id="KeyH" transform="translate(16, 160)">
+      <rect x="282" y="0" width="36" height="42" class="key-base" rx="6" />
+      <text x="300" y="22" class="key-lbl">H</text>
+    </g>
+    <g id="KeyJ" transform="translate(16, 160)">
+      <rect x="324" y="0" width="36" height="42" class="key-base" rx="6" />
+      <text x="342" y="22" class="key-lbl">J</text>
+    </g>
+    <g id="KeyK" transform="translate(16, 160)">
+      <rect x="366" y="0" width="36" height="42" class="key-base" rx="6" />
+      <text x="384" y="22" class="key-lbl">K</text>
+    </g>
+    <g id="KeyL" transform="translate(16, 160)">
+      <rect x="408" y="0" width="36" height="42" class="key-base" rx="6" />
+      <text x="426" y="22" class="key-lbl">L</text>
+    </g>
+    <g id="Semicolon" transform="translate(16, 160)">
+      <rect x="450" y="0" width="36" height="42" class="key-base" rx="6" />
+      <text x="468" y="22" class="key-lbl">;</text>
+    </g>
+    <g id="Quote" transform="translate(16, 160)">
+      <rect x="492" y="0" width="36" height="42" class="key-base" rx="6" />
+      <text x="510" y="22" class="key-lbl">&#x27;</text>
+    </g>
+    <g id="Enter" transform="translate(16, 160)">
+      <rect x="534" y="0" width="72" height="42" class="key-base" rx="6" />
+      <text x="570" y="22" class="key-lbl">enter</text>
+    </g>
+    <g id="Numpad4" transform="translate(774, 160)">
+      <rect x="0" y="0" width="38" height="42" class="key-base" rx="6" />
+      <text x="19" y="22" class="key-lbl">4</text>
+    </g>
+    <g id="Numpad5" transform="translate(774, 160)">
+      <rect x="44" y="0" width="38" height="42" class="key-base" rx="6" />
+      <text x="63" y="22" class="key-lbl">5</text>
+    </g>
+    <g id="Numpad6" transform="translate(774, 160)">
+      <rect x="88" y="0" width="38" height="42" class="key-base" rx="6" />
+      <text x="107" y="22" class="key-lbl">6</text>
+    </g>
+    <g id="ShiftLeft" transform="translate(16, 210)">
+      <rect x="0" y="0" width="86" height="42" class="key-base key-assigned" stroke="#06b6d4" stroke-width="1.8" style="animation: anim_step_2 20s infinite;" rx="6" />
+      <text x="43" y="22" class="key-lbl">shift</text>
+    </g>
+    <g id="KeyZ" transform="translate(16, 210)">
+      <rect x="92" y="0" width="36" height="42" class="key-base" rx="6" />
+      <text x="110" y="22" class="key-lbl">Z</text>
+    </g>
+    <g id="KeyX" transform="translate(16, 210)">
+      <rect x="134" y="0" width="36" height="42" class="key-base" rx="6" />
+      <text x="152" y="22" class="key-lbl">X</text>
+    </g>
+    <g id="KeyC" transform="translate(16, 210)">
+      <rect x="176" y="0" width="36" height="42" class="key-base" rx="6" />
+      <text x="194" y="22" class="key-lbl">C</text>
+    </g>
+    <g id="KeyV" transform="translate(16, 210)">
+      <rect x="218" y="0" width="36" height="42" class="key-base" rx="6" />
+      <text x="236" y="22" class="key-lbl">V</text>
+    </g>
+    <g id="KeyB" transform="translate(16, 210)">
+      <rect x="260" y="0" width="36" height="42" class="key-base" rx="6" />
+      <text x="278" y="22" class="key-lbl">B</text>
+    </g>
+    <g id="KeyN" transform="translate(16, 210)">
+      <rect x="302" y="0" width="36" height="42" class="key-base" rx="6" />
+      <text x="320" y="22" class="key-lbl">N</text>
+    </g>
+    <g id="KeyM" transform="translate(16, 210)">
+      <rect x="344" y="0" width="36" height="42" class="key-base" rx="6" />
+      <text x="362" y="22" class="key-lbl">M</text>
+    </g>
+    <g id="Comma" transform="translate(16, 210)">
+      <rect x="386" y="0" width="36" height="42" class="key-base key-assigned" stroke="#8b5cf6" stroke-width="1.8" style="animation: anim_step_8 20s infinite;" rx="6" />
+      <text x="404" y="22" class="key-lbl">,</text>
+    </g>
+    <g id="Period" transform="translate(16, 210)">
+      <rect x="428" y="0" width="36" height="42" class="key-base key-assigned" stroke="#8b5cf6" stroke-width="1.8" style="animation: anim_step_8 20s infinite;" rx="6" />
+      <text x="446" y="22" class="key-lbl">.</text>
+    </g>
+    <g id="Slash" transform="translate(16, 210)">
+      <rect x="470" y="0" width="36" height="42" class="key-base" rx="6" />
+      <text x="488" y="22" class="key-lbl">/</text>
+    </g>
+    <g id="ShiftRight" transform="translate(16, 210)">
+      <rect x="512" y="0" width="94" height="42" class="key-base" rx="6" />
+      <text x="559" y="22" class="key-lbl">shift</text>
+    </g>
+    <g id="ArrowUp" transform="translate(680, 210)">
+      <rect x="0" y="0" width="36" height="42" class="key-base key-assigned" stroke="#06b6d4" stroke-width="1.8" style="animation: anim_step_1 20s infinite;" rx="6" />
+      <text x="18" y="22" class="key-lbl">↑</text>
+    </g>
+    <g id="Numpad1" transform="translate(774, 210)">
+      <rect x="0" y="0" width="38" height="42" class="key-base" rx="6" />
+      <text x="19" y="22" class="key-lbl">1</text>
+    </g>
+    <g id="Numpad2" transform="translate(774, 210)">
+      <rect x="44" y="0" width="38" height="42" class="key-base" rx="6" />
+      <text x="63" y="22" class="key-lbl">2</text>
+    </g>
+    <g id="Numpad3" transform="translate(774, 210)">
+      <rect x="88" y="0" width="38" height="42" class="key-base" rx="6" />
+      <text x="107" y="22" class="key-lbl">3</text>
+    </g>
+    <g id="NumpadEnter" transform="translate(774, 210)">
+      <rect x="132" y="0" width="38" height="92" class="key-base" rx="6" />
+      <text x="151" y="46" class="key-lbl-sub">enter</text>
+    </g>
+    <g id="ControlLeft" transform="translate(16, 260)">
+      <rect x="0" y="0" width="46" height="42" class="key-base key-assigned" stroke="#ef4444" stroke-width="1.8" style="animation: anim_step_4 20s infinite;" rx="6" />
+      <text x="23" y="22" class="key-lbl">ctrl</text>
+    </g>
+    <g id="AltLeft" transform="translate(16, 260)">
+      <rect x="52" y="0" width="52" height="42" class="key-base" rx="6" />
+      <g transform="translate(71, 15)">
+        <rect x="0" y="0" width="6.2" height="6.2" rx="1" fill="var(--kb-text)" />
+        <rect x="7.8" y="0" width="6.2" height="6.2" rx="1" fill="var(--kb-text)" />
+        <rect x="0" y="7.8" width="6.2" height="6.2" rx="1" fill="var(--kb-text)" />
+        <rect x="7.8" y="7.8" width="6.2" height="6.2" rx="1" fill="var(--kb-text)" />
+      </g>
+    </g>
+    <g id="MetaLeft" transform="translate(16, 260)">
+      <rect x="110" y="0" width="56" height="42" class="key-base" rx="6" />
+      <text x="138" y="22" class="key-lbl">alt</text>
+    </g>
+    <g id="Space" transform="translate(16, 260)">
+      <rect x="172" y="0" width="248" height="42" class="key-base key-assigned" stroke="#06b6d4" stroke-width="1.8" style="animation: anim_step_3 20s infinite;" rx="6" />
+      <text x="296" y="22" class="key-lbl">Spacebar</text>
+    </g>
+    <g id="MetaRight" transform="translate(16, 260)">
+      <rect x="426" y="0" width="52" height="42" class="key-base" rx="6" />
+      <text x="452" y="22" class="key-lbl">alt</text>
+    </g>
+    <g id="AltRight" transform="translate(16, 260)">
+      <rect x="484" y="0" width="46" height="42" class="key-base" rx="6" />
+      <g transform="translate(500, 15)">
+        <rect x="0" y="0" width="6.2" height="6.2" rx="1" fill="var(--kb-text)" />
+        <rect x="7.8" y="0" width="6.2" height="6.2" rx="1" fill="var(--kb-text)" />
+        <rect x="0" y="7.8" width="6.2" height="6.2" rx="1" fill="var(--kb-text)" />
+        <rect x="7.8" y="7.8" width="6.2" height="6.2" rx="1" fill="var(--kb-text)" />
+      </g>
+    </g>
+    <g id="ControlRight" transform="translate(16, 260)">
+      <rect x="536" y="0" width="70" height="42" class="key-base" rx="6" />
+      <text x="571" y="22" class="key-lbl">ctrl</text>
+    </g>
+    <g id="ArrowLeft" transform="translate(638, 260)">
+      <rect x="0" y="0" width="36" height="42" class="key-base key-assigned" stroke="#06b6d4" stroke-width="1.8" style="animation: anim_step_1 20s infinite;" rx="6" />
+      <text x="18" y="22" class="key-lbl">←</text>
+    </g>
+    <g id="ArrowDown" transform="translate(638, 260)">
+      <rect x="42" y="0" width="36" height="42" class="key-base key-assigned" stroke="#06b6d4" stroke-width="1.8" style="animation: anim_step_1 20s infinite;" rx="6" />
+      <text x="60" y="22" class="key-lbl">↓</text>
+    </g>
+    <g id="ArrowRight" transform="translate(638, 260)">
+      <rect x="84" y="0" width="36" height="42" class="key-base key-assigned" stroke="#06b6d4" stroke-width="1.8" style="animation: anim_step_1 20s infinite;" rx="6" />
+      <text x="102" y="22" class="key-lbl">→</text>
+    </g>
+    <g id="Numpad0" transform="translate(774, 260)">
+      <rect x="0" y="0" width="82" height="42" class="key-base" rx="6" />
+      <text x="41" y="22" class="key-lbl">0</text>
+    </g>
+    <g id="NumpadDecimal" transform="translate(774, 260)">
+      <rect x="88" y="0" width="38" height="42" class="key-base" rx="6" />
+      <text x="107" y="22" class="key-lbl">.</text>
+    </g>
+  </g>
+
+  <!-- Action Banner -->
+  <g id="action-banner" transform="translate(0, 334)">
+    <rect width="960" height="85" class="banner-box" />
+
+    <!-- Step 0: W / A / S / D → Move Forward, Left, Back, Right -->
+    <g class="cap-step cap-step-0">
+      <text x="480" y="26" class="banner-tag" style="fill: #06b6d4;">FIRST-PERSON MOVEMENT • PRIMARY</text>
+      <text x="480" y="48" class="banner-text">W / A / S / D → Move Forward, Left, Back, Right</text>
+      <text x="480" y="68" class="banner-sub">Standard FPS movement around the compound, passageways, and underground lab</text>
+    </g>
+    <!-- Step 1: Arrow Keys ( ↑ / ← / ↓ / → ) → Move & Navigate Menus -->
+    <g class="cap-step cap-step-1">
+      <text x="480" y="26" class="banner-tag" style="fill: #06b6d4;">FIRST-PERSON MOVEMENT • ALTERNATIVE</text>
+      <text x="480" y="48" class="banner-text">Arrow Keys ( ↑ / ← / ↓ / → ) → Move &amp; Navigate Menus</text>
+      <text x="480" y="68" class="banner-sub">Alternative directional movement and menu selection across scenes</text>
+    </g>
+    <!-- Step 2: Left Shift (Hold) → Run -->
+    <g class="cap-step cap-step-2">
+      <text x="480" y="26" class="banner-tag" style="fill: #06b6d4;">MOBILITY • SPRINT</text>
+      <text x="480" y="48" class="banner-text">Left Shift (Hold) → Run</text>
+      <text x="480" y="68" class="banner-sub">Hold while moving to sprint away from approaching zombies</text>
+    </g>
+    <!-- Step 3: Spacebar → Jump -->
+    <g class="cap-step cap-step-3">
+      <text x="480" y="26" class="banner-tag" style="fill: #06b6d4;">MOBILITY • JUMP</text>
+      <text x="480" y="48" class="banner-text">Spacebar → Jump</text>
+      <text x="480" y="68" class="banner-sub">Leap over low obstacles and debris (also bound to middle mouse button)</text>
+    </g>
+    <!-- Step 4: Left Ctrl → Shoot / Melee Attack -->
+    <g class="cap-step cap-step-4">
+      <text x="480" y="26" class="banner-tag" style="fill: #ef4444;">COMBAT • FIRE / ATTACK</text>
+      <text x="480" y="48" class="banner-text">Left Ctrl → Shoot / Melee Attack</text>
+      <text x="480" y="68" class="banner-sub">Fires M9 pistol or swings chainsaw / crowbar (also left mouse button)</text>
+    </g>
+    <!-- Step 5: R Key → Reload Weapon -->
+    <g class="cap-step cap-step-5">
+      <text x="480" y="26" class="banner-tag" style="fill: #ef4444;">COMBAT • RELOAD</text>
+      <text x="480" y="48" class="banner-text">R Key → Reload Weapon</text>
+      <text x="480" y="68" class="banner-sub">Reloads the M9 pistol magazine from reserve ammunition</text>
+    </g>
+    <!-- Step 6: Numpad [ - ] / [ + ] → Switch Weapon -->
+    <g class="cap-step cap-step-6">
+      <text x="480" y="26" class="banner-tag" style="fill: #ef4444;">COMBAT • WEAPON SELECT</text>
+      <text x="480" y="48" class="banner-text">Numpad [ - ] / [ + ] → Switch Weapon</text>
+      <text x="480" y="68" class="banner-sub">Cycles between unlocked weapons: M9 pistol, chainsaw, and crowbar</text>
+    </g>
+    <!-- Step 7: E Key → Interact, Pick Up, or Open Doors -->
+    <g class="cap-step cap-step-7">
+      <text x="480" y="26" class="banner-tag" style="fill: #f59e0b;">WORLD INTERACTION • ACTION</text>
+      <text x="480" y="48" class="banner-text">E Key → Interact, Pick Up, or Open Doors</text>
+      <text x="480" y="68" class="banner-sub">Picks up weapons, triggers switches, and opens security doors (recommended in WebGL)</text>
+    </g>
+    <!-- Step 8: Comma ( , ) / Period ( . ) → Previous / Next Music Track -->
+    <g class="cap-step cap-step-8">
+      <text x="480" y="26" class="banner-tag" style="fill: #8b5cf6;">AUDIO CONTROLS • SOUNDTRACK</text>
+      <text x="480" y="48" class="banner-text">Comma ( , ) / Period ( . ) → Previous / Next Music Track</text>
+      <text x="480" y="68" class="banner-sub">Skips between original soundtrack tracks (or shoot the Hi-Fi / wall speakers)</text>
+    </g>
+    <!-- Step 9: Esc → Pause Game -->
+    <g class="cap-step cap-step-9">
+      <text x="480" y="26" class="banner-tag" style="fill: #10b981;">SYSTEM NAVIGATION • PAUSE</text>
+      <text x="480" y="48" class="banner-text">Esc → Pause Game</text>
+      <text x="480" y="68" class="banner-sub">Opens the Pause menu to resume gameplay or return to the Main Menu</text>
+    </g>
+  </g>
+</svg>

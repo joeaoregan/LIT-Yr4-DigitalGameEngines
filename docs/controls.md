@@ -12,6 +12,8 @@
 
 ## Keyboard and mouse
 
+![Zombie Apocalypse Keyboard Controls](images/svg/keyboard_controls.svg)
+
 | Action | Keyboard / mouse |
 | --- | --- |
 | Move | `WASD` or arrow keys |
